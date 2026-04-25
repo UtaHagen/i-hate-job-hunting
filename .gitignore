@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Playwright
+playwright/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+data/
+state/
+
+# Real config contains resume + personal LinkedIn URL — use config.example.py as template
+config.py
+
+approaches.md
